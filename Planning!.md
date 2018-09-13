@@ -17,9 +17,9 @@ A ticket is required to join a session.
 * ### Sessions
 A session is an offline event created by a host. Players can join a session by paying one or more tickets.
 
-## Business model
+# Business model
 Tickets are required to join a session. Tickets can be purchased individually or on a subscription basis. All new accounts will get 3 tickets for free.
 
-## Pitfalls
+# Pitfalls
 Players could potentially bypass the ticket system. E.g. contacting the host directly after the first session.
 
